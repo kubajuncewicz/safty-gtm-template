@@ -3,5 +3,5 @@ documentation: "https://github.com/kubajuncewicz/safty-gtm-template#readme"
 versions:
   # The sha is the commit in the PUBLIC gallery repository that holds this template.tpl, filled
   # in after that repository exists (docs/skrypty-ogolne.md, "Kroki wlasciciela").
-  - sha: 0ec1391328ecceb6b1c39b3add6a7e212f564116
+  - sha: 97e80b0f4448fe9e140fe6657c99e2deff89f65f
     changeNotes: Initial release.
