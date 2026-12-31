@@ -582,4 +582,4 @@ setup: |-
 
 ___NOTES___
 
-Created on 05.11.2026. Source and tests: https://github.com/<owner>/safty-gtm-template (see README.md).
+Created on 05.11.2026. Source and tests: https://github.com/kubajuncewicz/safty-gtm-template (see README.md).
